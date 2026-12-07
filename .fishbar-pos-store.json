@@ -1,0 +1,323 @@
+{
+  "orders": [
+    {
+      "id": "seed-1003",
+      "billNumber": "FB-2026-1003",
+      "kotNumber": "KOT-03",
+      "createdAt": "2026-12-07T01:41:54.364Z",
+      "updatedAt": "2026-12-07T01:44:54.364Z",
+      "source": "Customer WhatsApp",
+      "status": "Incoming",
+      "paymentMethod": "UPI on WhatsApp",
+      "paymentStatus": "Unpaid",
+      "promoCode": "FRESH15",
+      "customer": {
+        "name": "Aarav Kulkarni",
+        "phone": "9820411890",
+        "address": "Flat 902, Ocean Crest Towers, Pali Hill, Bandra West",
+        "landmark": "Opposite Zig Zag Road",
+        "instructions": "Call on WhatsApp when at gate"
+      },
+      "items": [
+        {
+          "key": "pomfret-tandoori::Regular::Coastal Spice",
+          "itemId": "pomfret-tandoori",
+          "shortcode": "F01",
+          "name": "Neon Tandoori Pomfret",
+          "category": "Tandoor & Grill",
+          "portion": "Regular",
+          "spice": "Coastal Spice",
+          "unitPrice": 680,
+          "quantity": 1
+        },
+        {
+          "key": "butter-garlic-prawns::Jumbo::Mild",
+          "itemId": "butter-garlic-prawns",
+          "shortcode": "P02",
+          "name": "Electric Butter Garlic Prawns",
+          "category": "Tandoor & Grill",
+          "portion": "Jumbo",
+          "spice": "Mild",
+          "unitPrice": 780,
+          "quantity": 1
+        },
+        {
+          "key": "electric-lagoon::Regular::Mild",
+          "itemId": "electric-lagoon",
+          "shortcode": "D02",
+          "name": "Electric Blue Lagoon Tiki",
+          "category": "Neon Tiki Bar",
+          "portion": "Regular",
+          "spice": "Mild",
+          "unitPrice": 240,
+          "quantity": 2
+        }
+      ],
+      "bill": {
+        "itemCount": 4,
+        "subtotal": 1940,
+        "discountPercent": 15,
+        "discountAmount": 291,
+        "packagingFee": 35,
+        "deliveryFee": 0,
+        "serviceCharge": 0,
+        "isFreeDelivery": true,
+        "taxableAmount": 1684,
+        "cgstAmount": 42.1,
+        "sgstAmount": 42.1,
+        "totalTax": 84.2,
+        "rawTotal": 1768.2,
+        "roundOff": -0.2,
+        "grandTotal": 1768
+      },
+      "whatsappSentCount": 1
+    },
+    {
+      "id": "seed-1002",
+      "billNumber": "FB-2026-1002",
+      "kotNumber": "KOT-02",
+      "createdAt": "2026-12-07T01:24:54.364Z",
+      "updatedAt": "2026-12-07T01:36:54.364Z",
+      "source": "Petpooja POS",
+      "status": "Preparing",
+      "paymentMethod": "Cash on Delivery",
+      "paymentStatus": "Unpaid",
+      "customer": {
+        "name": "Neha Deshmukh",
+        "phone": "9819204455",
+        "address": "Bungalow 7, 16th Road, Khar West, Mumbai",
+        "landmark": "Near Khar Gymkhana",
+        "riderName": "Vikram S."
+      },
+      "items": [
+        {
+          "key": "malabar-crab-roast::Regular::Fiery Neon",
+          "itemId": "malabar-crab-roast",
+          "shortcode": "K01",
+          "name": "Fiery Mud Crab Ghee Roast",
+          "category": "Coastal Curries",
+          "portion": "Regular",
+          "spice": "Fiery Neon",
+          "unitPrice": 890,
+          "quantity": 1,
+          "note": "Extra curry leaves & tissue pack"
+        },
+        {
+          "key": "crispy-calamari::Regular::Coastal Spice",
+          "itemId": "crispy-calamari",
+          "shortcode": "C01",
+          "name": "Flash-Fried Pepper Calamari",
+          "category": "Crispy Fry Bar",
+          "portion": "Regular",
+          "spice": "Coastal Spice",
+          "unitPrice": 440,
+          "quantity": 1
+        }
+      ],
+      "bill": {
+        "itemCount": 2,
+        "subtotal": 1330,
+        "discountPercent": 0,
+        "discountAmount": 0,
+        "packagingFee": 35,
+        "deliveryFee": 0,
+        "serviceCharge": 0,
+        "isFreeDelivery": true,
+        "taxableAmount": 1365,
+        "cgstAmount": 34.13,
+        "sgstAmount": 34.13,
+        "totalTax": 68.26,
+        "rawTotal": 1433.26,
+        "roundOff": -0.26,
+        "grandTotal": 1433
+      },
+      "whatsappSentCount": 1
+    },
+    {
+      "id": "seed-1001",
+      "billNumber": "FB-2026-1001",
+      "kotNumber": "KOT-01",
+      "createdAt": "2026-12-07T00:58:54.364Z",
+      "updatedAt": "2026-12-07T01:32:54.364Z",
+      "source": "Customer WhatsApp",
+      "status": "Out for Delivery",
+      "paymentMethod": "UPI on WhatsApp",
+      "paymentStatus": "Paid",
+      "customer": {
+        "name": "Kabir Malhotra",
+        "phone": "9833519082",
+        "address": "301 Bayview Residency, Carter Road, Bandra West",
+        "landmark": "Above Blue Tokai",
+        "riderName": "Arjun P."
+      },
+      "items": [
+        {
+          "key": "rava-surmai::Regular::Fiery Neon",
+          "itemId": "rava-surmai",
+          "shortcode": "C02",
+          "name": "Konkan Rava Fry Surmai",
+          "category": "Crispy Fry Bar",
+          "portion": "Regular",
+          "spice": "Fiery Neon",
+          "unitPrice": 590,
+          "quantity": 1
+        },
+        {
+          "key": "sunset-citrus-fizz::Regular::Mild",
+          "itemId": "sunset-citrus-fizz",
+          "shortcode": "D01",
+          "name": "Golden Sunset Citrus Cooler",
+          "category": "Neon Tiki Bar",
+          "portion": "Regular",
+          "spice": "Mild",
+          "unitPrice": 220,
+          "quantity": 1
+        }
+      ],
+      "bill": {
+        "itemCount": 2,
+        "subtotal": 810,
+        "discountPercent": 0,
+        "discountAmount": 0,
+        "packagingFee": 35,
+        "deliveryFee": 49,
+        "serviceCharge": 0,
+        "isFreeDelivery": false,
+        "taxableAmount": 845,
+        "cgstAmount": 21.13,
+        "sgstAmount": 21.13,
+        "totalTax": 42.26,
+        "rawTotal": 936.26,
+        "roundOff": -0.26,
+        "grandTotal": 936
+      },
+      "whatsappSentCount": 2
+    },
+    {
+      "id": "seed-0998",
+      "billNumber": "FB-2026-0998",
+      "kotNumber": "KOT-00",
+      "createdAt": "2026-12-04T01:50:54.364Z",
+      "updatedAt": "2026-12-04T02:32:54.364Z",
+      "source": "Customer WhatsApp",
+      "serviceType": "Delivery",
+      "status": "Delivered",
+      "paymentMethod": "UPI on WhatsApp",
+      "paymentStatus": "Paid",
+      "promoCode": "FISH20",
+      "customer": {
+        "name": "Aarav Kulkarni",
+        "phone": "9820411890",
+        "address": "Flat 902, Ocean Crest Towers, Pali Hill, Bandra West",
+        "landmark": "Opposite Zig Zag Road",
+        "riderName": "Vikram S."
+      },
+      "items": [
+        {
+          "key": "malabar-crab-roast::Regular::Fiery Neon",
+          "itemId": "malabar-crab-roast",
+          "shortcode": "K01",
+          "name": "Fiery Mud Crab Ghee Roast",
+          "category": "Coastal Curries",
+          "portion": "Regular",
+          "spice": "Fiery Neon",
+          "unitPrice": 890,
+          "quantity": 1,
+          "note": "Extra curry leaves & tissue pack"
+        },
+        {
+          "key": "crispy-calamari::Regular::Coastal Spice",
+          "itemId": "crispy-calamari",
+          "shortcode": "C01",
+          "name": "Flash-Fried Pepper Calamari",
+          "category": "Crispy Fry Bar",
+          "portion": "Regular",
+          "spice": "Coastal Spice",
+          "unitPrice": 440,
+          "quantity": 1
+        }
+      ],
+      "bill": {
+        "itemCount": 2,
+        "subtotal": 1330,
+        "discountPercent": 20,
+        "discountAmount": 266,
+        "packagingFee": 35,
+        "deliveryFee": 0,
+        "serviceCharge": 0,
+        "isFreeDelivery": true,
+        "taxableAmount": 1099,
+        "cgstAmount": 27.48,
+        "sgstAmount": 27.48,
+        "totalTax": 54.96,
+        "rawTotal": 1153.96,
+        "roundOff": 0.04,
+        "grandTotal": 1154
+      },
+      "whatsappSentCount": 2
+    },
+    {
+      "id": "seed-0992",
+      "billNumber": "FB-2026-0992",
+      "kotNumber": "KOT-00",
+      "createdAt": "2026-11-28T01:50:54.364Z",
+      "updatedAt": "2026-11-28T02:28:54.364Z",
+      "source": "Customer WhatsApp",
+      "serviceType": "Delivery",
+      "status": "Delivered",
+      "paymentMethod": "UPI on WhatsApp",
+      "paymentStatus": "Paid",
+      "customer": {
+        "name": "Aarav Kulkarni",
+        "phone": "9820411890",
+        "address": "Flat 902, Ocean Crest Towers, Pali Hill, Bandra West",
+        "landmark": "Opposite Zig Zag Road",
+        "riderName": "Arjun P."
+      },
+      "items": [
+        {
+          "key": "pomfret-tandoori::Regular::Coastal Spice",
+          "itemId": "pomfret-tandoori",
+          "shortcode": "F01",
+          "name": "Neon Tandoori Pomfret",
+          "category": "Tandoor & Grill",
+          "portion": "Regular",
+          "spice": "Coastal Spice",
+          "unitPrice": 680,
+          "quantity": 1
+        },
+        {
+          "key": "rava-surmai::Regular::Fiery Neon",
+          "itemId": "rava-surmai",
+          "shortcode": "C02",
+          "name": "Konkan Rava Fry Surmai",
+          "category": "Crispy Fry Bar",
+          "portion": "Regular",
+          "spice": "Fiery Neon",
+          "unitPrice": 590,
+          "quantity": 1
+        }
+      ],
+      "bill": {
+        "itemCount": 2,
+        "subtotal": 1270,
+        "discountPercent": 0,
+        "discountAmount": 0,
+        "packagingFee": 35,
+        "deliveryFee": 0,
+        "serviceCharge": 0,
+        "isFreeDelivery": true,
+        "taxableAmount": 1305,
+        "cgstAmount": 32.63,
+        "sgstAmount": 32.63,
+        "totalTax": 65.26,
+        "rawTotal": 1370.26,
+        "roundOff": -0.26,
+        "grandTotal": 1370
+      },
+      "whatsappSentCount": 2
+    }
+  ],
+  "settings": null,
+  "serviceState": null
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Fish Bar — Neon Seafood & WhatsApp POS",
+  "description": "Vibrant fresh seafood bar with interactive neon menu, instant WhatsApp delivery ordering, and a Petpooja-style WhatsApp POS billing and KOT management system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
